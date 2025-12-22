@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.chart-container {
+    margin: 20px auto;
+    text-align: center;
+}
+
+.chart-container img {
+    max-width: 90%;
+    height: auto;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 12px #aaa;
+}
+
+.insights {
+    margin: 20px auto;
+    width: 80%;
+}

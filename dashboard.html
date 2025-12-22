@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stock Market Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Stock Market Dashboard</h1>
+
+    <!-- Section for chart images -->
+    <div class="chart-container">
+        <h2>Stock Price & SMA</h2>
+        <img src="charts/price_sma.png" alt="Price SMA Chart">
+    </div>
+
+    <div class="chart-container">
+        <h2>Trading Volume</h2>
+        <img src="charts/volume.png" alt="Volume Chart">
+    </div>
+
+    <!-- Section for insights -->
+    <div class="insights">
+        <h2>Top 5 Gain Days</h2>
+        <ul id="top-gain"></ul>
+
+        <h2>Top 5 Loss Days</h2>
+        <ul id="top-loss"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
