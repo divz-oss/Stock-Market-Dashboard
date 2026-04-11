@@ -4,10 +4,24 @@
     <meta charset="UTF-8">
     <title>Stock Market Dashboard</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
     <h1>Stock Market Dashboard</h1>
+    <input id="stockInput">
+<button id="searchBtn">Search</button>
 
+<h2 id="stockName"></h2>
+
+<p><b>Price</b>: <span id="price"></span></p>
+<p><b>Open</b>: <span id="open"></span></p>
+<p><b>High</b>: <span id="high"></span></p>
+<p><b>Low</b>: <span id="low"></span></p>
+<p><b>Change</b>: <span id="change"></span></p>
+<p><b>Percent</b>: <span id="percent"></span></p>
+
+<h2>Stock Price Chart</h2>
+<canvas id="stockChart" width="400" height="200"></canvas>
     <!-- Section for chart images -->
     <div class="chart-container">
         <h2>Stock Price & SMA</h2>
@@ -28,6 +42,8 @@
         <ul id="top-loss"></ul>
     </div>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
+
 </body>
+
 </html>
